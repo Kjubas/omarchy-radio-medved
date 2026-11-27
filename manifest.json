@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.kjubas.radio-medved",
+  "name": "Radio Medved",
+  "version": "1.0.0",
+  "author": "Kjubas",
+  "license": "MIT",
+  "description": "Виджет верхней панели Omarchy для прослушивания прямого эфира Radio Medved с обложкой трека и регулировкой громкости.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Radio Medved",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
